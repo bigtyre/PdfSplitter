@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="67.73333mm"
+   height="67.73333mm"
+   viewBox="0 0 67.73333 67.73333"
+   version="1.1"
+   id="svg1"
+   inkscape:export-filename="Icon-png-256x256.png"
+   inkscape:export-xdpi="384.00003"
+   inkscape:export-ydpi="384.00003"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="icon.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="2.0132505"
+     inkscape:cx="155.22162"
+     inkscape:cy="130.38616"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible"
+       id="marker7"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="0.5"
+       markerHeight="0.5"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path7" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="0.5"
+       markerHeight="0.5"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-103.38314,-91.534726)">
+    <g
+       id="g12"
+       transform="matrix(3.4958011,0,0,3.4958011,-258.02376,-228.45248)">
+      <g
+         id="g11"
+         transform="matrix(0.10102395,0,0,0.10102395,101.94839,94.366951)">
+        <g
+           id="g8"
+           transform="matrix(1.1580708,0,0,1.1580708,-17.283815,-15.165899)">
+          <rect
+             style="fill:#ff0000;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;paint-order:markers stroke fill"
+             id="rect3"
+             width="73.990005"
+             height="54.933964"
+             x="35.352242"
+             y="95.943718"
+             ry="7.0841002" />
+          <text
+             xml:space="preserve"
+             style="font-weight:bold;font-size:32.5669px;line-height:110%;font-family:'Segoe UI';-inkscape-font-specification:'Segoe UI Bold';text-align:start;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#ffffff;stroke:none;stroke-width:0.923158;stroke-linecap:round;stroke-linejoin:round;paint-order:markers stroke fill"
+             x="40.900715"
+             y="135.73517"
+             id="text2"><tspan
+               sodipodi:role="line"
+               id="tspan2"
+               style="font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;font-family:'Segoe UI';-inkscape-font-specification:'Segoe UI Heavy';fill:#ffffff;stroke:none;stroke-width:0.923158"
+               x="40.900715"
+               y="135.73517">PDF</tspan></text>
+        </g>
+        <g
+           id="g9"
+           transform="matrix(1.1532808,0,0,1.1532808,-17.908288,-14.706327)">
+          <rect
+             style="fill:#ff0000;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;paint-order:markers stroke fill"
+             id="rect4"
+             width="73.990005"
+             height="54.933964"
+             x="116.83324"
+             y="95.943718"
+             ry="7.0841002" />
+          <text
+             xml:space="preserve"
+             style="font-weight:bold;font-size:32.1509px;line-height:110%;font-family:'Segoe UI';-inkscape-font-specification:'Segoe UI Bold';text-align:start;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#ffffff;stroke:none;stroke-width:0.911364;stroke-linecap:round;stroke-linejoin:round;paint-order:markers stroke fill"
+             x="123.14521"
+             y="135.58949"
+             id="text4"><tspan
+               sodipodi:role="line"
+               id="tspan4"
+               style="font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;font-family:'Segoe UI';-inkscape-font-specification:'Segoe UI Heavy';fill:#ffffff;stroke:none;stroke-width:0.911364"
+               x="123.14521"
+               y="135.58949">PDF</tspan></text>
+        </g>
+      </g>
+      <g
+         id="g7"
+         transform="matrix(0.10102395,0,0,0.10102395,101.91958,93.534818)">
+        <path
+           style="fill:none;stroke:#ff0000;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;marker-start:url(#Triangle);marker-end:url(#marker7);paint-order:markers stroke fill"
+           d="M 72.298498,88.873825 V 72.670211 H 154.44743 V 89.98897"
+           id="path5"
+           sodipodi:nodetypes="cccc" />
+        <path
+           style="fill:none;stroke:#ff0000;stroke-width:7.05398;stroke-linecap:round;stroke-linejoin:round;paint-order:markers stroke fill"
+           d="M 113.37296,56.695193 V 71.337815"
+           id="path6" />
+      </g>
+      <g
+         id="g18"
+         transform="matrix(0.10102395,0,0,0.10102395,106.94839,82.186511)">
+        <g
+           id="g16"
+           transform="matrix(1.1580708,0,0,1.1580708,-17.283815,-15.165899)">
+          <rect
+             style="fill:#ff0000;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;paint-order:markers stroke fill"
+             id="rect16"
+             width="73.990005"
+             height="54.933964"
+             x="35.352242"
+             y="95.943718"
+             ry="7.0841002" />
+          <text
+             xml:space="preserve"
+             style="font-weight:bold;font-size:32.5669px;line-height:110%;font-family:'Segoe UI';-inkscape-font-specification:'Segoe UI Bold';text-align:start;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#ffffff;stroke:none;stroke-width:0.923158;stroke-linecap:round;stroke-linejoin:round;paint-order:markers stroke fill"
+             x="40.900715"
+             y="135.73517"
+             id="text16"><tspan
+               sodipodi:role="line"
+               id="tspan16"
+               style="font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;font-family:'Segoe UI';-inkscape-font-specification:'Segoe UI Heavy';fill:#ffffff;stroke:none;stroke-width:0.923158"
+               x="40.900715"
+               y="135.73517">PDF</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
